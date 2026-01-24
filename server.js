@@ -24,7 +24,9 @@ app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
 
 // Routes
+// Routes
 app.use('/api/auth', authRoutes);
+app.use('/api/rooms', require('./routes/roomRoutes'));
 
 // Basic Health Check
 app.get('/', (req, res) => {

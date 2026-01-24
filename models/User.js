@@ -21,6 +21,12 @@ const userSchema = mongoose.Schema({
     createdAt: {
         type: Date,
         default: Date.now
+    },
+    role: {
+        type: String,
+        enum: ['therapist', 'client'],
+        default: 'client',
+        required: true
     }
 });
 
