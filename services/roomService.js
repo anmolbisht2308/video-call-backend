@@ -2,9 +2,10 @@ const Room = require('../models/Room');
 const Message = require('../models/Message');
 
 const createRoom = async (user) => {
-    if (user.role !== 'therapist') {
-        throw new Error('Only therapists can create rooms');
-    }
+    // Allow any authenticated user to create a room
+    // if (user.role !== 'therapist') {
+    //    throw new Error('Only therapists can create rooms');
+    // }
 
     // Generate a simple 6-char room ID
     const roomId = Math.random().toString(36).substring(2, 8);
