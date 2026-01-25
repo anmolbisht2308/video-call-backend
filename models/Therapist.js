@@ -103,7 +103,8 @@ const therapistSchema = new Schema(
         },
 
         // Availability
-        available_time_slots: {
+        // Availability
+        availability: {
             type: Map,
             of: [String],
             // Example:
