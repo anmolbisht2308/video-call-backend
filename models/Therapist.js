@@ -104,15 +104,18 @@ const therapistSchema = new Schema(
 
         // Availability
         // Availability
+        // Availability
         availability: {
             type: Map,
             of: [String],
-            // Example:
-            // {
-            //   "Tuesday": ["2 to 4 PM", "7 to 9 PM"],
-            //   "Wednesday": ["2 to 6 PM"],
-            //   ...
-            // }
+            // "Monday": ["09:00-17:00"]
+        },
+
+        // Availability Overrides
+        availability_overrides: {
+            type: Map,
+            of: [String],
+            // "2024-05-25": ["10:00-12:00"] OR [] (for day off)
         },
 
         price: {
