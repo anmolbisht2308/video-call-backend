@@ -28,6 +28,7 @@ app.use(cookieParser());
 app.use('/api/auth', authRoutes);
 app.use('/api/rooms', require('./routes/roomRoutes'));
 app.use('/api/therapists', require('./routes/therapistRoutes'));
+app.use('/api/bookings', require('./routes/bookingRoutes'));
 
 // Basic Health Check
 app.get('/', (req, res) => {
